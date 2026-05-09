@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команда - Green Dream</title>
+   <link rel="stylesheet" href="teamstyle.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Roboto:wght@400;900&display=swap" rel="stylesheet">
+<style>
+    @font-face {
+        font-family: 'Postertoaster';
+        src: url('fonts/Postertoaster.ttf') format('truetype');
+    }
+    @font-face {
+        font-family: 'ANVYL';
+        src: url('fonts/ANVYL.otf') format('truetype');
+    }
+    @font-face {
+        font-family: 'Postertoaster';
+        src: url('fonts/Postertoaster.ttf') format('truetype');
+    }
+    @font-face {
+        font-family: 'ANVYL';
+        src: url('fonts/ANVYL.otf') format('truetype');
+    }
+    @font-face {
+        font-family: 'ST-Brigantina-free';
+        src: url('fonts/ST-Brigantina-free.otf') format('truetype');
+    }
+    @font-face {
+        font-family: 'EcosystemFont';
+        src: url('fonts/Bézier Sans™_ExtraBold.ttf') format('truetype');
+        font-weight: bold;
+    }
+    @font-face {
+        font-family: 'QuoteFont';
+        src: url('fonts/Bézier Sans™_Regular.ttf') format('truetype');
+        font-weight: normal;
+    }
+    @font-face {
+        font-family: 'HeroTitleFont';
+        src: url('fonts/ваш_шрифт_для_заголовка.ttf') format('truetype');
+    }
+    @font-face {
+        font-family: 'HeroSubtitleFont';
+        src: url('fonts/Bézier\ Sans™_Regular.ttf') format('truetype');
+    }
+    @font-face {
+        font-family: 'RoleFont';
+        src: url('fonts/TD\ Mars.otf') format('truetype');
+    }
+    @font-face {
+        font-family: 'QuoteTextFont';
+        src: url('fonts/Bézier\ Sans™_Regular.ttf') format('truetype');
+    }
+    @font-face {
+        font-family: 'GalleryTitleFont';
+        src: url('fonts/PlayfairDisplaySC-Black.ttf') format('truetype');
+    }
+</style>
+</head>
+<body class="has-fixed-header">
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Основная навигация">
+            <a href="index.html" class="site-brand">Green Dream</a>
+            <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+                <span class="menu-toggle-icon"></span>
+            </button>
+            <div class="site-menu" data-site-menu>
+                <a href="index.html">Главная</a>
+                <a href="projects.html">Проекты</a>
+                <a href="team.html" aria-current="page">Команда</a>
+                <a href="#" data-open-join>Присоединиться</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero секция с фоновой картинкой -->
+        <section class="team-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Эксперты, влюбленные<br>в свое дело</h1>
+                <p class="hero-subtitle">Мы объединили лучших специалистов, чтобы сделать планету чище</p>
+            </div>
+        </section>
+
+        <!-- Секция с фотографиями и текстом (ступеньки) -->
+        <section class="team-members">
+            <div class="members-container">
+                <!-- Листья слева -->
+                <img src="images/лисьтя рыжие их не предупредили.png" class="leaf leaf-left" alt="leaf">
+
+                <!-- Участник 1 -->
+                <div class="member-item">
+                    <div class="member-photo">
+                        <img src="images/я черная.png" alt="Сальникова Татьяна" class="default-photo">
+                        <img src="images/я цветная.jpg" alt="Сальникова Татьяна" class="hover-photo">
+                    </div>
+                    <div class="member-info">
+                        <div class="member-role">Руководитель службы по обеспечению<br>инженерной защиты окружающей среды</div>
+                        <div class="member-description stepped-text">
+                            Сальникова Татьяна отвечает за разработку и внедрение инженерных решений для минимизации негативного воздействия хозяйственной деятельности на окружающую среду.
+                        </div>
+                        <div class="member-quote">«Спасла более 100 проектов от дедлайна».</div>
+                    </div>
+                </div>
+
+                <!-- Участник 2 -->
+                <div class="member-item">
+                    <div class="member-photo">
+                        <img src="images/Маша черная.jpg" alt="Своеволина Мария" class="default-photo">
+                        <img src="images/маша цветная.jpg" alt="Своеволина Мария" class="hover-photo">
+                    </div>
+                    <div class="member-info">
+                        <div class="member-role">Специалист по охране водных ресурсов</div>
+                        <div class="member-description stepped-text">
+                            Своеволина Мария отвечает за изучение, защиту, восстановление и рациональное использование водных объектов, а также разработку и реализацию мер по минимизации негативного воздействия на водные экосистемы.
+                        </div>
+                        <div class="member-quote">«В дизайне опирается на психологию восприятия».</div>
+                    </div>
+                </div>
+
+                <!-- Участник 3 -->
+                <div class="member-item">
+                    <div class="member-photo">
+                        <img src="images/Катя черная.jpg" alt="Шарапова Катерина" class="default-photo">
+                        <img src="images/Катя цветная.jpg" alt="Шарапова Катерина" class="hover-photo">
+                    </div>
+                    <div class="member-info">
+                        <div class="member-role">Специалист в области управления отходами</div>
+                        <div class="member-description stepped-text">
+                            Шарапова Катерина отвечает за разработку, внедрение и контроль систем обращения с отходами с учетом экологических, экономических и социальных аспектов.
+                        </div>
+                        <div class="member-quote">«Знает о налогах всё и даже чуть больше».</div>
+                    </div>
+                </div>
+
+                <!-- Листья справа -->
+                <img src="images/трава зеленая.png" class="leaf leaf-right" alt="leaf">
+            </div>
+        </section>
+
+        <!-- Секция с диаграммами -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <!-- Диаграмма 1 -->
+                <div class="stat-item">
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100" class="circular-chart">
+                            <circle cx="50" cy="50" r="45" class="circle-bg"/>
+                            <circle cx="50" cy="50" r="45" class="circle" style="stroke-dasharray: 283; stroke-dashoffset: 70;"/>
+                            <text x="50" y="55" class="percentage">85%</text>
+                        </svg>
+                    </div>
+                    <div class="stat-text">150+ выпитых чашек кофе в неделю.</div>
+                </div>
+
+                <!-- Диаграмма 2 -->
+                <div class="stat-item">
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100" class="circular-chart">
+                            <circle cx="50" cy="50" r="45" class="circle-bg"/>
+                            <circle cx="50" cy="50" r="45" class="circle" style="stroke-dasharray: 283; stroke-dashoffset: 113;"/>
+                            <text x="50" y="55" class="percentage">60%</text>
+                        </svg>
+                    </div>
+                    <div class="stat-text">5 стран — география наших сотрудников.</div>
+                </div>
+
+                <!-- Диаграмма 3 (по центру) -->
+                <div class="stat-item stat-item-center">
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100" class="circular-chart">
+                            <circle cx="50" cy="50" r="45" class="circle-bg"/>
+                            <circle cx="50" cy="50" r="45" class="circle" style="stroke-dasharray: 283; stroke-dashoffset: 42;"/>
+                            <text x="50" y="55" class="percentage">95%</text>
+                        </svg>
+                    </div>
+                    <div class="stat-text">300+ успешно завершенных кейсов.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция галереи "Наш драйв" -->
+        <section class="gallery-section">
+            <h2 class="gallery-title">Наш драйв</h2>
+            <div class="gallery-grid">
+                <img src="images/маша мем с неграми.jpg" alt="Драйв 1">
+                <img src="images/байкал мусор.jpg" alt="Драйв 2">
+                <img src="images/животные.jpg" alt="Драйв 3">
+                <img src="images/катя дерево.jpg" alt="Драйв 4">
+                <img src="images/науч рук.png" alt="Драйв 5">
+            </div>
+        </section>
+
+        <!-- Тонкая полоса и CTA блок -->
+        <div class="thin-divider"></div>
+
+        <section class="join-team">
+            <div class="join-container">
+                <div class="join-text">
+                    Хочешь внести вклад в защиту природы?<br>
+                    Присоединяйся к нам!
+                </div>
+                <a href="#" class="join-button" data-open-join>Вступить в команду</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер (как на странице проектов) -->
+    <footer class="footer-alt">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <p class="footer-heading">Контакты</p>
+                <p class="footer-email">greendream@gmail.com</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Telegram"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Telegram_logo_icon.svg/1280px-Telegram_logo_icon.svg.png" width="24" alt="Telegram" class="social-icon"></a>
+                    <a href="#" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="24" alt="Instagram" class="social-icon"></a>
+                    <a href="#" aria-label="Сайт"><img src="https://cdn-icons-png.flaticon.com/512/1946/1946436.png" width="24" alt="Сайт" class="social-icon"></a>
+                </div>
+            </div>
+
+            <div class="footer-col footer-center">
+                <p class="footer-heading">Присоединиться</p>
+                <div class="join-icon">
+                    <a href="#" data-open-join aria-label="Стать участником">
+                        <img src="https://cdn-icons-png.flaticon.com/512/748/748137.png" width="50" alt="Стать участником">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Разделы</p>
+                <ul class="footer-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="projects.html">Проекты</a></li>
+                    <li><a href="team.html">Команда</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+<script src="shared.js" defer></script>
+</body>
+</html>

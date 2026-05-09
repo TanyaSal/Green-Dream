@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <!-- Подключаем шрифты (Serif для заголовка) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
+<style>
+    /* Подключение скачанных шрифтов */
+    @font-face {
+        font-family: 'Postertoaster';
+        src: url('fonts/Postertoaster.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+    
+    @font-face {
+        font-family: 'ANVYL';
+        src: url('fonts/ANVYL.otf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+    
+    @font-face {
+        font-family: 'ST-Brigantina-free';
+        src: url('fonts/ST-Brigantina-free.otf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+</style>
+<style>
+    /* Шрифт для заголовка ЭКОСИСТЕМУ */
+    @font-face {
+        font-family: 'EcosystemFont';
+        src: url('fonts/Bézier\ Sans™_ExtraBold.ttf') format('truetype');
+        font-weight: bold;
+    }
+    
+    /* Шрифт для цитаты */
+    @font-face {
+        font-family: 'QuoteFont';
+        src: url('fonts/Bézier\ Sans™_Regular.ttf') format('truetype');
+        font-weight: normal;
+    }
+</style>
+</head>
+<body class="has-fixed-header">
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Основная навигация">
+            <a href="index.html" class="site-brand">Green Dream</a>
+            <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+                <span class="menu-toggle-icon"></span>
+            </button>
+            <div class="site-menu" data-site-menu>
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="projects.html">Проекты</a>
+                <a href="team.html">Команда</a>
+                <a href="#" data-open-join>Присоединиться</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="main-title">GREEN DREAM</h1>
+            <p class="hero-description">
+                <strong>Green Dream</strong> — волонтерское эко-сообщество, которое объединяет людей для
+                защиты природы, поддержки заповедников и развития экологических инициатив.
+            </p>
+            
+            <div class="cta-box">
+                Поможем миру стать чище!
+            </div>
+
+            <div class="scroll-down">
+                <p>Листай вниз</p>
+                <div class="arrow">↓</div>
+            </div>
+        </div>
+    </section>
+     <section class="ecosystem">
+        <!-- Декоративные листья (можно заменить на свои PNG) -->
+        <img src="images/лисьтя рыжие их не предупредили.png" class="leaf leaf-1" alt="leaf">
+        <img src="images/трава зеленая.png" class="leaf leaf-2" alt="leaf">
+        <img src="images/мой любимый фрукт.png" class="leaf leaf-3" alt="leaf">
+
+        <div class="container">
+            <div class="ecosystem-header">
+                <p class="pre-title">Добро пожаловать в нашу</p>
+                <h2 class="section-title">ЭКОСИСТЕМУ</h2>
+            </div>
+
+            <div class="quote-container">
+                <p>«Вдохновляем на осознанную жизнь в гармонии с природой.</p>
+                <p>Делимся советами, новостями и эко-проектами.</p>
+                <p>Присоединяйтесь — вместе сохраним</p>
+                <p>планету для будущих поколений!»</p>
+            </div>
+
+            <div class="staggered-gallery">
+                <div class="gallery-item item-1">
+                    <img src="https://i.pinimg.com/736x/8c/78/bd/8c78bd9c4e67a86019cf0d4c3d0ed13c.jpg" >
+                </div>
+                <div class="gallery-item item-2">
+                    <img src="images/сосна.jpg" >
+                </div>
+                <div class="gallery-item item-3">
+                    <img src="images/барашек шон.jpg" >
+                </div>
+                <div class="gallery-item item-4">
+                    <img src="images/пейзаж осень.png" >
+                </div>
+                <div class="gallery-item item-5">
+                    <img src="https://img.freepik.com/premium-photo/high-angle-view-trees-forest-against-sky_1048944-26529601.jpg?semt=ais_hybrid&w=740&q=80" >
+                </div>
+            </div>
+
+            <div class="action-buttons">
+    <a href="projects.html" class="btn btn-filled">Библиотека проектов</a>
+    <a href="#" class="btn btn-outline" data-open-join>Следить за новостями</a>
+</div>
+        </div>
+    </section>
+     <!-- Секция РЕЗИДЕНТЫ -->
+    <section class="residents">
+        <div class="container">
+            <h2 class="residents-title">РЕЗИДЕНТЫ</h2>
+            
+            <div class="residents-main">
+    <div class="resident-photo big-photo left-photo">
+        <img src="images/красивый дядя.png" alt="Resident 1">
+        <div class="resident-caption left-caption">
+            <p class="resident-name">ВАДИМ</p>
+            <p class="resident-surname">ТИХОМИРОВ</p>
+            <p class="resident-role">(ОСНОВАТЕЛЬ)</p>
+        </div>
+    </div>
+
+    <div class="resident-info">
+        <img src="images/листья2.0.png" class="leaf-branch" alt="decor">
+    </div>
+
+    <div class="resident-photo big-photo right-photo">
+        <img src="images/морген кто моргенштерн.jpg" alt="Resident 2">
+        <div class="resident-caption right-caption">
+            <p class="resident-name">АЛИШЕР</p>
+            <p class="resident-surname">МОРГЕНШТЕРН</p>
+            <p class="resident-role">(АКТИВИСТ)</p>
+        </div>
+    </div>
+</div>
+
+            <!-- Маленькая галерея резидентов -->
+            <div class="residents-grid">
+                <img src="images/рыцарь.png" alt="User">
+                <img src="images/красивый дядя другой.png" alt="User">
+                <img src="images/тетя бибика.png" alt="User">
+                <img src="images/тетя кафе.png" alt="User">
+                <img src="images/девочка с персиками.png" alt="User">
+                <img src="images/я.jpg" alt="User">
+            </div>
+        </div>
+    </section>
+    <!-- Блок призыва к действию (CTA) -->
+    <section class="cta-simple">
+        <div class="container cta-flex">
+            <div class="cta-text">
+                <p>Не жди идеальный момент,</p>
+                <p>Будь с природой здесь и сейчас</p>
+            </div>
+            <a href="#" class="btn-apply" data-open-join>Подать заявку</a>
+        </div>
+    </section>
+
+    <!-- ФУТЕР (как на странице команда) -->
+<footer class="footer-alt">
+    <div class="footer-inner">
+        <div class="footer-col">
+            <p class="footer-heading">Контакты</p>
+            <p class="footer-email">greendream@gmail.com</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Telegram"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Telegram_logo_icon.svg/1280px-Telegram_logo_icon.svg.png" width="24" alt="Telegram" class="social-icon"></a>
+                <a href="#" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="24" alt="Instagram" class="social-icon"></a>
+                <a href="#" aria-label="Сайт"><img src="https://cdn-icons-png.flaticon.com/512/1946/1946436.png" width="24" alt="Сайт" class="social-icon"></a>
+            </div>
+        </div>
+
+        <div class="footer-col footer-center">
+            <p class="footer-heading">Присоединиться</p>
+            <div class="join-icon">
+                <a href="#" data-open-join aria-label="Стать участником">
+                    <img src="https://cdn-icons-png.flaticon.com/512/748/748137.png" width="50" alt="Стать участником">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Разделы</p>
+            <ul class="footer-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="projects.html">Проекты</a></li>
+                <li><a href="team.html">Команда</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="shared.js" defer></script>
+    <!-- Модальное окно для галереи резидентов -->
+    <div id="residentsModal" class="residents-modal">
+        <button class="modal-nav prev">&lt;</button>
+        <div class="residents-modal-content">
+            <button class="residents-modal-close">&times;</button>
+            <img id="residentsModalImage" src="" alt="Увеличенное фото">
+        </div>
+        <button class="modal-nav next">&gt;</button>
+    </div>
+
+    <script>
+        // Модальное окно для галереи резидентов
+        const residentsImages = document.querySelectorAll('.residents-grid img');
+        const residentsModal = document.getElementById('residentsModal');
+        const residentsModalImage = document.getElementById('residentsModalImage');
+        const residentsCloseBtn = document.querySelector('.residents-modal-close');
+        const prevBtn = document.querySelector('.modal-nav.prev');
+        const nextBtn = document.querySelector('.modal-nav.next');
+        
+        let currentImageIndex = 0;
+        const imagesArray = Array.from(residentsImages);
+        
+        function openResidentsModal(index) {
+            currentImageIndex = index;
+            residentsModalImage.src = imagesArray[currentImageIndex].src;
+            residentsModalImage.alt = imagesArray[currentImageIndex].alt;
+            residentsModal.classList.add('active');
+            document.body.classList.add('residents-modal-open');
+        }
+        
+        function closeResidentsModal() {
+            residentsModal.classList.remove('active');
+            document.body.classList.remove('residents-modal-open');
+        }
+        
+        function showNextImage() {
+            currentImageIndex = (currentImageIndex + 1) % imagesArray.length;
+            residentsModalImage.src = imagesArray[currentImageIndex].src;
+            residentsModalImage.alt = imagesArray[currentImageIndex].alt;
+        }
+        
+        function showPrevImage() {
+            currentImageIndex = (currentImageIndex - 1 + imagesArray.length) % imagesArray.length;
+            residentsModalImage.src = imagesArray[currentImageIndex].src;
+            residentsModalImage.alt = imagesArray[currentImageIndex].alt;
+        }
+        
+        if (imagesArray.length > 0) {
+            imagesArray.forEach((img, index) => {
+                img.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    openResidentsModal(index);
+                });
+            });
+        }
+        
+        if (residentsCloseBtn) residentsCloseBtn.addEventListener('click', closeResidentsModal);
+        if (prevBtn) prevBtn.addEventListener('click', showPrevImage);
+        if (nextBtn) nextBtn.addEventListener('click', showNextImage);
+        
+        if (residentsModal) {
+            residentsModal.addEventListener('click', function(e) {
+                if (e.target === residentsModal) {
+                    closeResidentsModal();
+                }
+            });
+        }
+        
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && residentsModal.classList.contains('active')) {
+                closeResidentsModal();
+            }
+        });
+        
+        document.addEventListener('keydown', function(e) {
+            if (residentsModal.classList.contains('active')) {
+                if (e.key === 'ArrowRight') {
+                    showNextImage();
+                } else if (e.key === 'ArrowLeft') {
+                    showPrevImage();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+ 
+
+    

@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Навигация (копия стиля с доработкой) */
+/* Навигация (как на главной) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(10, 10, 10, 0.95);
+    padding: 15px 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 400;
+    width: 200px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-item {
+    color: #a6a6a6;
+    text-decoration: none;
+    padding: 0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-item.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.nav-item:hover {
+    color: white;
+}
+/* Фон страницы */
+.projects-hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('images/кисы.png'); /* Фото тигров в воде */
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0 96px;
+    position: relative;
+}
+
+/* Стеклянная карточка (Glassmorphism) */
+.glass-info {
+    position: absolute;
+    top: 150px;
+    left: max(16px, calc((100% - var(--content-max-width)) / 2));
+    width: 320px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    text-align: left;
+}
+
+.glass-info p { 
+    margin-bottom: 10px; 
+    line-height: 1.2; 
+}
+
+.glass-text-top { 
+    font-size: 35px; 
+    font-weight: 100;
+    font-family: 'ANVYL', 'Roboto', sans-serif;
+}
+
+.glass-number { 
+    font-size: 80px; 
+    font-weight: 900;
+    font-family: 'TDMars', 'Roboto', sans-serif;
+    line-height: 1;
+}
+
+.glass-text-mid { 
+    font-size: 35px; 
+    font-weight: 700;
+    font-family: 'ANVYL', 'Roboto', sans-serif;
+}
+
+.glass-accent { 
+    font-size: 40px; 
+    font-weight: 900; 
+    font-style: italic;
+}
+
+.glass-text-bottom { 
+    font-size: 30px; 
+    color: #ccc; 
+    font-family: 'ANVYL', 'Roboto', sans-serif;
+    margin-bottom: 0;
+}
+/* Заголовок страницы */
+.page-title {
+    position: absolute;
+    top: 150px;
+    right: max(16px, calc((100% - var(--content-max-width)) / 2));
+    text-align: right;
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -2px;
+    max-width: 520px;
+}
+
+/* Контейнер с карточками - 4 карточки в ряд */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 500px; /* Опускаем карточки, чтобы заходили на фон */
+    margin-bottom: 64px;
+    padding: 0 16px;
+    position: relative;
+    z-index: 10;
+}
+
+.project-card {
+    text-align: left;
+    cursor: pointer;
+}
+
+.img-wrapper {
+    overflow: hidden;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    position: relative;
+    /* Добавляем рамку-подсветку */
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+}
+
+/* Анимация при наведении - подсветка по краю и увеличение без искажения */
+.project-card:hover .img-wrapper {
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Увеличение изображения при наведении */
+.project-card:hover .img-wrapper img {
+    transform: scale(1.08);
+}
+
+.project-card:hover .project-label {
+    color: #cfcfcf;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.695);
+}
+
+.project-label {
+    font-size: 18px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.project-excerpt {
+    margin-top: 10px;
+    color: #d0d0d0;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 95%;
+}
+
+.projects-about {
+    margin-top: 10px;
+}
+
+.projects-about-inner {
+    margin: 0 auto;
+    padding: 0 16px;
+    max-width: var(--content-max-width);
+}
+
+.projects-about-title {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 900;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+}
+
+.projects-about-text {
+    color: #d6d6d6;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin-bottom: 32px;
+}
+
+.projects-principles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.principle-card {
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 16px;
+    padding: 20px 18px;
+}
+
+.principle-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.principle-card p {
+    color: #c9c9c9;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+    .projects-hero {
+        padding-top: 110px;
+    }
+
+    .glass-info, .page-title {
+        position: static;
+        margin: 20px auto;
+        text-align: center;
+        left: auto;
+        right: auto;
+    }
+
+    .glass-info {
+        width: min(340px, calc(100% - 32px));
+        padding: clamp(20px, 4vw, 32px);
+    }
+
+    .page-title {
+        max-width: 640px;
+        font-size: clamp(40px, 8vw, 72px);
+        line-height: 0.95;
+    }
+
+    .projects-container {
+        margin-top: 48px;
+    }
+}
+
+/* Стили для модального окна */
+.project-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-modal.active {
+    display: flex;
+}
+
+/* Блюр для основной страницы */
+body.modal-open {
+    overflow: hidden;
+}
+
+.modal-content {
+    background-color: #000;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    order: -1;
+}
+
+.modal-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.modal-thumbnail {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: auto;
+}
+
+.modal-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.modal-body {
+    margin-top: 20px;
+}
+
+.modal-title {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.modal-description {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.modal-meta {
+    margin-top: 14px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+.modal-meta strong {
+    color: #fff;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 992px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .img-wrapper img {
+        height: 250px;
+    }
+    
+    .modal-content {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    .modal-thumbnail {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .modal-title {
+        font-size: 20px;
+    }
+
+    .projects-principles {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects-hero {
+        padding: 84px 0 56px;
+        min-height: auto;
+    }
+
+    .glass-info {
+        width: min(300px, calc(100% - 28px));
+        padding: 18px 16px;
+        border-radius: 22px;
+    }
+
+    .glass-text-top,
+    .glass-text-mid {
+        font-size: clamp(20px, 6.8vw, 28px);
+    }
+
+    .glass-number {
+        font-size: clamp(46px, 14vw, 66px);
+    }
+
+    .glass-accent {
+        font-size: clamp(23px, 7.6vw, 32px);
+    }
+
+    .glass-text-bottom {
+        font-size: clamp(18px, 5.8vw, 24px);
+    }
+
+    .page-title {
+        font-size: clamp(30px, 9.5vw, 42px);
+        letter-spacing: -1px;
+        line-height: 0.92;
+        margin-top: 10px;
+    }
+
+    .projects-container {
+        margin-top: 24px;
+        padding: 0 14px;
+        gap: 16px;
+    }
+
+    .project-label {
+        font-size: 16px;
+    }
+
+    .project-excerpt {
+        font-size: 14px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .img-wrapper img {
+        height: 200px;
+    }
+
+    .page-title {
+        font-size: clamp(28px, 9vw, 34px);
+    }
+
+    .glass-info {
+        width: min(270px, calc(100% - 24px));
+    }
+}
+/* Черный фон между секциями */
+.black-spacer {
+    background-color: #000;
+    height: 80px;
+    width: 100%;
+}
+
+/* Сохраняем дистанцию до футера после сетки карточек */
+.projects-hero {
+    padding-bottom: 96px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+    
+    .nav-links {
+        gap: 15px;
+    }
+    
+    .nav-item {
+        font-size: 11px;
+    }
+}
